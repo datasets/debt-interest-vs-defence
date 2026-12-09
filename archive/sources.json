@@ -1,0 +1,153 @@
+[
+  {
+    "file": "imf-pfmh-ie.json",
+    "url": "https://www.imf.org/external/datamapper/api/v1/ie",
+    "retrieved": "2026-12-09",
+    "bytes": 195726,
+    "sha256": "85fe1aa107c778d3ac8a3e1fceec16d470ad2443c4cc38314e37694c210c103e",
+    "note": "Interest paid on public debt, percent of GDP, every country in the IMF payload"
+  },
+  {
+    "file": "imf-indicators.json",
+    "url": "https://www.imf.org/external/datamapper/api/v1/indicators",
+    "retrieved": "2026-12-09",
+    "bytes": 48417,
+    "sha256": "0237c9006063522f2828e7ea8675ba74aea83b18fe6e7e0347c500a0414ec0a5",
+    "note": "indicator metadata (label, source, last-modified)"
+  },
+  {
+    "file": "imf-copyright-and-terms.html",
+    "url": "https://www.imf.org/en/about/copyright-and-terms",
+    "retrieved": "2026-12-09",
+    "bytes": 10959,
+    "sha256": "3d61ec7a6443b5517a199f7f6d888add85ce8c296d68a6e6bad2a3e8e2ca8316",
+    "note": "script blocks emptied"
+  },
+  {
+    "file": "oecd-d41-general-government.csv",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NASEC10@DF_TABLE12_EXP,/A.USA+GBR+FRA+JPN+DEU+ITA+CAN+AUS+ESP+NLD+SWE+NOR+KOR+ISR+TUR+POL+GRC.S13...D41.......",
+    "retrieved": "2026-12-09",
+    "bytes": 278361,
+    "sha256": "b904676976a91a3caf8392cccd782357a7dcc5351208dd6c15dbe46e2c09295f",
+    "note": "Table 12 (expenditure), D41 interest, sector S13, every unit and price base the table holds"
+  },
+  {
+    "file": "oecd-gdp-national-currency.csv",
+    "url": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.NAD,DSD_NAMAIN10@DF_TABLE1_EXPENDITURE,/A.USA+GBR+FRA+JPN+DEU+ITA+CAN+AUS+ESP+NLD+SWE+NOR+KOR+ISR+TUR+POL+GRC.S1..B1GQ....XDC.V..",
+    "retrieved": "2026-12-09",
+    "bytes": 437238,
+    "sha256": "d43e02f736944696671652e9fe03e7f5cad3ac696746d77cef25cb374b70de14",
+    "note": "Table 1, B1GQ gross domestic product, national currency, current prices"
+  },
+  {
+    "file": "oecd-table12-exp-dataflow.xml",
+    "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE12_EXP/latest?references=none",
+    "retrieved": "2026-12-09",
+    "bytes": 8567,
+    "sha256": "1dea2a6233841111d43b1bb01cc509d19d47a4c000ee42654aa2c6b0367f8b2c",
+    "note": "dataflow record (title, version)"
+  },
+  {
+    "file": "omb-hist10z1-fy2027.xlsx",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/04/hist10z1_fy2027.xlsx",
+    "retrieved": "2026-12-09",
+    "bytes": 13680,
+    "sha256": "a96b9aba7ece50daf1c04d26a8036dd758be47da825a31869df3ab450cb1bd53",
+    "note": "Table 10.1, Gross Domestic Product and Deflators"
+  },
+  {
+    "file": "whitehouse-copyright.html",
+    "url": "https://www.whitehouse.gov/copyright/",
+    "retrieved": "2026-12-09",
+    "bytes": 230994,
+    "sha256": "87e58c0c01dba844fb960d460548ec3b28572c058be1c59a417a72d61d2e1e50",
+    "note": "script blocks emptied"
+  },
+  {
+    "file": "ons-nmfx-cg-net-interest.csv",
+    "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/nmfx/pusf",
+    "retrieved": "2026-12-09",
+    "bytes": 13190,
+    "sha256": "64f5ff32d87b3a10e3599bbbc81624ad1fd829bde0901c72f80ec7a0e9f40a6c",
+    "note": "CG: Current expenditure: Net Interest payable, GBP million, annual (calendar year) and quarterly"
+  },
+  {
+    "file": "ons-ybha-gdp.csv",
+    "url": "https://www.ons.gov.uk/generator?format=csv&uri=/economy/grossdomesticproductgdp/timeseries/ybha/pn2",
+    "retrieved": "2026-12-09",
+    "bytes": 7247,
+    "sha256": "a59f0d23cd0bdcfac8b627025034788e09d6f54af1a0f10d3ba0eba4ac193390",
+    "note": "GDP at market prices, current prices, GBP million, annual (calendar year) and quarterly"
+  },
+  {
+    "file": "ons-terms.html",
+    "url": "https://www.ons.gov.uk/help/termsandconditions",
+    "retrieved": "2026-12-09",
+    "bytes": 131487,
+    "sha256": "34bb60069c3895425b01e1700a34a167dc29f497765ec4538d1c2dcd1d85ddb9",
+    "note": "script blocks emptied"
+  },
+  {
+    "file": "boe-legal.html",
+    "url": "https://www.bankofengland.co.uk/legal",
+    "retrieved": "2026-12-09",
+    "bytes": 75740,
+    "sha256": "505f2ca4dfa7c5b9f17d6a0c651c71a90c3456328dbb9701b1cc0f16aaee5d76",
+    "note": "script blocks emptied; the Bank's re-use terms, kept because the millennium dataset is NOT used"
+  },
+  {
+    "file": "sipri-milex-database.xlsx",
+    "url": "https://www.sipri.org/sites/default/files/SIPRI-Milex-data-1949-2025_v1.2.xlsx",
+    "retrieved": "2026-12-09",
+    "bytes": 922552,
+    "sha256": "6cc3a30b1064f9f02e60236667eef82e08cad42910ce630909d004ad2c398a9d"
+  },
+  {
+    "file": "sipri-milex-page.html",
+    "url": "https://www.sipri.org/databases/milex",
+    "retrieved": "2026-12-09",
+    "bytes": 38159,
+    "sha256": "9bed124529434e2c3875f2ea2070c4f63e1711b8d1b8e9f7a83725688484d2c9",
+    "note": "script blocks emptied"
+  },
+  {
+    "file": "sipri-terms-and-conditions.html",
+    "url": "https://www.sipri.org/databases/terms",
+    "retrieved": "2026-12-09",
+    "bytes": 41026,
+    "sha256": "f011e33976e156637d3732dbe1bf6a79147808de28b57a67b047ecf6eff284d4",
+    "note": "script blocks emptied"
+  },
+  {
+    "file": "sipri-sources-and-methods.html",
+    "url": "https://www.sipri.org/databases/milex/sources-and-methods",
+    "retrieved": "2026-12-09",
+    "bytes": 59326,
+    "sha256": "fd7a2c1df599abe98cc79b87acaa605d7d0624cd469308d059bfb2fa854f0085",
+    "note": "script blocks emptied; the definition of military expenditure"
+  },
+  {
+    "file": "us-outlays-extract.csv",
+    "url": "https://datahub.io/core/us-federal-outlays-by-function",
+    "retrieved": "2026-12-09",
+    "bytes": 14648,
+    "sha256": "646c106892042da9855c65646022c663a1bf78439305d20749fe3f930cc48a43",
+    "note": "rows for function 050 (National Defense) and 900 (Net Interest) copied from data/outlays-by-function.csv of github.com/datasets/us-federal-outlays-by-function at commit f0acc9a (2026-11-29); that file has sha256 a602d23d72f0866d65dd498818ffb626203c85a9d183cc5f0ba7845e0339c7a2; OMB Historical Tables FY2027 and Treasury MTS September 2026"
+  },
+  {
+    "file": "cia-noren-analysis-of-the-soviet-economy.pdf",
+    "url": "https://www.cia.gov/resources/csi/static/Watching-the-Bear-2-Chap2-TheEconomy.pdf",
+    "retrieved": "2026-12-09",
+    "bytes": 3689622,
+    "sha256": "aa610e509454002aef7dfa98a9261dbf9906c5eed5ac93b28271d4220891d9b1",
+    "note": "James Noren, Chapter II, CIA Center for the Study of Intelligence; read for what open CIA estimates of Soviet defence spending exist (no data taken from it)"
+  },
+  {
+    "file": "imf-pfmh-appendix-of-data-sources.pdf",
+    "url": "https://www.imf.org/external/datamapper/FPP/Appendix%20of%20Data%20Sources.pdf",
+    "retrieved": "2026-12-09",
+    "bytes": 183685,
+    "sha256": "74b54d5c36ec0567255aafb33f1693c30e59232879c620c9636abd09477f90e3",
+    "note": "IMF Public Finances in Modern History, Appendix of Data Sources (February 2025); fetched once by hand (not in fetch.mjs); says the database reports general government where available and gives central government otherwise via a sector dummy"
+  }
+]

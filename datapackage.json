@@ -1,0 +1,304 @@
+{
+  "name": "debt-interest-vs-defence",
+  "title": "Government Debt Interest vs Military Spending, % of GDP",
+  "description": "Government interest payments on debt and military spending, both as a percentage of GDP, by country and year: 20 countries plus the Soviet Union, interest from the 1800s for most and military spending from 1949, to 2024 and 2025. In 2024 eleven of the twenty countries with both figures paid more in interest than they spent on their militaries, against none of sixteen in 1960; Japan has done so every year since 1973 and the US since 2023. Interest is the IMF's Public Finances in Modern History series, military spending is SIPRI's, and national series (US OMB, UK ONS, OECD general government) with nominal local currency sit alongside in a long table with a source and definition on every row. Frozen snapshot of 9 December 2026. Mixed terms: attribution required, non-commercial use only for the SIPRI and IMF series.",
+  "status": "structured",
+  "keywords": [
+    "government debt interest",
+    "interest payments vs defence spending",
+    "military spending as share of GDP",
+    "debt service burden",
+    "Cold War defence spending",
+    "UK debt interest history",
+    "US interest vs defense",
+    "SIPRI",
+    "IMF Public Finances in Modern History"
+  ],
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0. Applies to the ONS series (ons-net-interest) only.",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+      "name": "US-PD",
+      "title": "US federal government work, not copyright protected. Applies to the OMB and Treasury series (omb-net-interest, omb-national-defense) only.",
+      "path": "https://www.whitehouse.gov/copyright/"
+    },
+    {
+      "name": "CC-BY-4.0",
+      "title": "OECD series (oecd-d41) only: our understanding is that OECD's data terms permit reuse with attribution. Credit: OECD, National Accounts.",
+      "path": "https://www.oecd.org/en/about/terms-conditions.html"
+    },
+    {
+      "name": "IMF-Copyright-and-Usage",
+      "title": "IMF series (imf-pfmh, the interest column of comparison.csv): IMF Special Terms for Statistical Data allow redistribution and derivative works with attribution to the IMF; commercial reuse needs IMF permission.",
+      "path": "https://www.imf.org/en/About/copyright-and-terms"
+    },
+    {
+      "name": "SIPRI-Terms-and-conditions",
+      "title": "SIPRI series (sipri, the defence column of comparison.csv): fair use only, non-commercial use; commercial use must be authorized and licensed. Credit line required.",
+      "path": "https://www.sipri.org/databases/terms"
+    }
+  ],
+  "sources": [
+    {
+      "title": "IMF, Public Finances in Modern History database (Mauro, Romeu, Binder and Zaman, 'A Modern History of Fiscal Prudence and Profligacy', Journal of Monetary Economics 2015; extended by Xueqi Li), interest paid on public debt, via the IMF DataMapper API",
+      "path": "https://www.imf.org/external/datamapper/datasets/FPP"
+    },
+    {
+      "title": "SIPRI Military Expenditure Database 1949-2025",
+      "path": "https://www.sipri.org/databases/milex"
+    },
+    {
+      "title": "OECD, annual national accounts: general government interest (D41, Table 12) and GDP (Table 1), OECD Data Explorer SDMX API",
+      "path": "https://sdmx.oecd.org/public/rest/dataflow/OECD.SDD.NAD/DSD_NASEC10@DF_TABLE12_EXP/latest"
+    },
+    {
+      "title": "US Office of Management and Budget, Historical Tables FY2027 (Tables 3.2 and 10.1), and US Treasury Monthly Treasury Statement, September 2026",
+      "path": "https://www.whitehouse.gov/omb/budget/historical-tables/"
+    },
+    {
+      "title": "UK Office for National Statistics, series NMFX (central government net interest payable) and YBHA (GDP at current market prices)",
+      "path": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/nmfx/pusf"
+    },
+    {
+      "title": "Core dataset us-federal-outlays-by-function (OMB and Treasury outlays by budget function, reused here)",
+      "path": "https://datahub.io/core/us-federal-outlays-by-function"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-09"
+  },
+  "resources": [
+    {
+      "path": "data/comparison.csv",
+      "name": "comparison",
+      "title": "Interest vs military spending, % of GDP, by country and year (IMF interest, SIPRI military spending)",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code (SUN for the Soviet Union, a retired code; the Soviet Union has rows in series.csv only)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year (the US series in series.csv are fiscal years)."
+          },
+          {
+            "name": "interest_pct_gdp",
+            "type": "number",
+            "description": "Interest paid on public debt, % of GDP: IMF Public Finances in Modern History, indicator ie. General government where available, otherwise central government. Empty where the IMF has no figure."
+          },
+          {
+            "name": "defence_pct_gdp",
+            "type": "number",
+            "description": "Military expenditure, % of GDP: SIPRI Military Expenditure Database, share of GDP (SIPRI holds fractions in its workbook, scaled here to percent). Empty where SIPRI has no figure."
+          },
+          {
+            "name": "interest_minus_defence_pp",
+            "type": "number",
+            "description": "interest_pct_gdp minus defence_pct_gdp, in percentage points; positive means interest is larger. Empty unless both are present."
+          },
+          {
+            "name": "interest_exceeds_defence",
+            "type": "boolean",
+            "description": "true if interest_pct_gdp is larger than defence_pct_gdp. Empty unless both are present."
+          },
+          {
+            "name": "interest_series",
+            "type": "string",
+            "description": "Series id of the interest figure; always imf-pfmh. Definitions are in series.csv and this row."
+          },
+          {
+            "name": "defence_series",
+            "type": "string",
+            "description": "Series id of the defence figure; always sipri."
+          },
+          {
+            "name": "defence_status",
+            "type": "string",
+            "description": "actual, estimate (SIPRI blue figures) or uncertain (SIPRI red, highly uncertain figures)."
+          },
+          {
+            "name": "interest_source",
+            "type": "string",
+            "description": "Source of the interest figure."
+          },
+          {
+            "name": "interest_definition",
+            "type": "string",
+            "description": "What the interest figure covers: sector, gross or net, basis."
+          },
+          {
+            "name": "defence_source",
+            "type": "string",
+            "description": "Source of the defence figure."
+          },
+          {
+            "name": "defence_definition",
+            "type": "string",
+            "description": "What the defence figure covers (SIPRI definition of military expenditure)."
+          }
+        ],
+        "primaryKey": [
+          "iso3",
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/series.csv",
+      "name": "series",
+      "title": "Every series, long: interest and defence from IMF, SIPRI, OECD, OMB and ONS, with nominal local currency, source and definition on each row",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code (SUN for the Soviet Union)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year: calendar year, except fiscal year for the omb-* series (US fiscal year ends 30 September; FY2026 is October 2025 to September 2026)."
+          },
+          {
+            "name": "measure",
+            "type": "string",
+            "description": "interest or defence."
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "description": "Series id: imf-pfmh (IMF interest), oecd-d41 (OECD general government interest), omb-net-interest (US federal net interest), ons-net-interest (UK central government net interest), sipri (military expenditure), omb-national-defense (US federal national defense)."
+          },
+          {
+            "name": "pct_gdp",
+            "type": "number",
+            "description": "Value as a percentage of GDP. Empty where the series has only a local-currency value (SIPRI for the Soviet Union; ONS interest in 1946 and 1947, before ONS GDP starts)."
+          },
+          {
+            "name": "local_million",
+            "type": "number",
+            "description": "Nominal value in millions of local currency at current prices, where the source gives it (OECD, OMB, ONS and SIPRI; the IMF series has none). Empty otherwise."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "ISO 4217 code of local_million (SUR for the Soviet rouble). Empty when local_million is empty. SIPRI and OECD restate old values in the latest currency, e.g. euro for pre-euro francs, lire and drachmas."
+          },
+          {
+            "name": "government_level",
+            "type": "string",
+            "description": "Which government the figure covers: general, central, or the IMF mix."
+          },
+          {
+            "name": "year_basis",
+            "type": "string",
+            "description": "Calendar year or fiscal year."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "actual; estimate or uncertain (SIPRI marks some figures as its own estimates or as highly uncertain); provisional (OECD provisional or estimated value, or a US ratio whose fiscal-year GDP is still an OMB estimate)."
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Source of the figure."
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "What the figure covers."
+          }
+        ],
+        "primaryKey": [
+          "iso3",
+          "year",
+          "series"
+        ]
+      }
+    },
+    {
+      "path": "data/countries.csv",
+      "name": "countries",
+      "title": "Countries: coverage, comparability notes and SIPRI footnotes",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 code."
+          },
+          {
+            "name": "imf_interest_first_year",
+            "type": "year",
+            "description": "First year with an IMF interest figure."
+          },
+          {
+            "name": "imf_interest_last_year",
+            "type": "year",
+            "description": "Last year with an IMF interest figure."
+          },
+          {
+            "name": "sipri_defence_first_year",
+            "type": "year",
+            "description": "First year with SIPRI military expenditure (share of GDP or local currency)."
+          },
+          {
+            "name": "sipri_defence_last_year",
+            "type": "year",
+            "description": "Last year with SIPRI military expenditure."
+          },
+          {
+            "name": "other_series",
+            "type": "string",
+            "description": "Other series in series.csv for this country, space separated."
+          },
+          {
+            "name": "comparability_note",
+            "type": "string",
+            "description": "What to know before comparing this country with others."
+          },
+          {
+            "name": "sipri_note",
+            "type": "string",
+            "description": "SIPRI footnotes for this country, as SIPRI words them (special-note symbols spelled out)."
+          }
+        ],
+        "primaryKey": [
+          "iso3"
+        ]
+      }
+    }
+  ]
+}
