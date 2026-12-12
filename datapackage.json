@@ -1,7 +1,7 @@
 {
   "name": "debt-interest-vs-defence",
-  "title": "Government Debt Interest vs Military Spending, % of GDP",
-  "description": "Government interest payments on debt and military spending, both as a percentage of GDP, by country and year: 20 countries plus the Soviet Union, interest from the 1800s for most and military spending from 1949, to 2024 and 2025. In 2024 eleven of the twenty countries with both figures paid more in interest than they spent on their militaries, against none of sixteen in 1960; Japan has done so every year since 1973 and the US since 2023. Interest is the IMF's Public Finances in Modern History series, military spending is SIPRI's, and national series (US OMB, UK ONS, OECD general government) with nominal local currency sit alongside in a long table with a source and definition on every row. Frozen snapshot of 9 December 2026. Mixed terms: attribution required, non-commercial use only for the SIPRI and IMF series.",
+  "title": "Debt Interest vs Military Spending by Country",
+  "description": "In 2024, 11 of the 20 countries covered paid more in interest on their government debt than they spent on their militaries, against none in 1960; the US joined them in 2023. Interest and military spending as a share of GDP for each country, interest back to the 1800s and military spending since 1949, from the IMF and SIPRI.",
   "status": "structured",
   "keywords": [
     "government debt interest",
@@ -297,6 +297,110 @@
         ],
         "primaryKey": [
           "iso3"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "us-interest-vs-defence",
+      "title": "The US now pays more in interest on its debt than it spends on its military",
+      "description": "United States, % of GDP. Military spending was 13.6% of GDP in 1953, during the Korean War; in 2024 interest was 4.0% and military spending 3.4%.",
+      "resources": [
+        "comparison"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": "datum.iso3 === 'USA' && datum.year >= 1949"
+          },
+          {
+            "fold": [
+              "interest_pct_gdp",
+              "defence_pct_gdp"
+            ],
+            "as": [
+              "measure",
+              "pct"
+            ]
+          },
+          {
+            "filter": "isValid(datum.pct) && datum.pct !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.pct)",
+            "as": "pct_num"
+          },
+          {
+            "calculate": "datum.measure === 'interest_pct_gdp' ? 'Interest on government debt' : 'Military spending'",
+            "as": "Spending"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line"
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    1949,
+                    2025
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": null,
+                  "format": "d"
+                }
+              },
+              "y": {
+                "field": "pct_num",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of GDP"
+                }
+              },
+              "color": {
+                "field": "Spending",
+                "type": "nominal",
+                "title": null,
+                "scale": {
+                  "domain": [
+                    "Interest on government debt",
+                    "Military spending"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                },
+                "legend": {
+                  "orient": "top-right"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "Spending"
+                },
+                {
+                  "field": "year",
+                  "title": "Year"
+                },
+                {
+                  "field": "pct_num",
+                  "title": "% of GDP",
+                  "format": ".1f"
+                }
+              ]
+            }
+          }
         ]
       }
     }

@@ -1,4 +1,4 @@
-What governments pay in interest on their debt and what they spend on their militaries, both as a share of GDP, for 20 countries and the Soviet Union, with interest back to the 1800s for most countries and military spending from 1949 to 2025. In 2024, 11 of the 20 countries with both figures paid more in interest than on their militaries; in 1960 it was none of 16. Interest is the IMF's long-run series, military spending is SIPRI's, and national series (US federal budget, UK Office for National Statistics, OECD general government) sit beside them with nominal local currency, a source and a definition on every row.
+In 2024, 11 of the 20 countries covered paid more in interest on their government debt than they spent on their militaries, against none in 1960; the US joined them in 2023. Interest and military spending as a share of GDP for each country, interest back to the 1800s and military spending since 1949, from the IMF and SIPRI.
 
 This is a frozen snapshot of 9 December 2026. Use is non-commercial: the headline columns are SIPRI and IMF figures, whose terms require attribution and bar commercial use without permission (see Source and licence).
 
