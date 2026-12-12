@@ -357,7 +357,8 @@
                 },
                 "axis": {
                   "title": null,
-                  "format": "d"
+                  "format": "d",
+                  "tickCount": 10
                 }
               },
               "y": {
