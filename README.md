@@ -10,6 +10,10 @@ This is a frozen snapshot of 9 December 2026. Use is non-commercial: the headlin
 - **The US crossed on the federal budget in fiscal 2024.** Net interest was 3.04% of GDP and national defense 3.02%, and by fiscal 2026 the gap was 3.3% against 3.0%. In 1953, in the Korean War, defense was 13.8% of GDP and net interest 1.3%; in 1960 it was 9.0% against 1.3%. The wider IMF and OECD measures of US interest run higher (4.0% and 4.7% of GDP in 2024, against 3.0% for the federal budget's net interest), which is why they cross defence earlier (2023 on the IMF series, 2014 on OECD's general government measure).
 - **There is no Soviet share-of-GDP series for the Cold War.** SIPRI has Soviet military spending in roubles for 1987 to 1990 only and no share of GDP; Russia starts in 1992, at 4.4% of GDP, and reaches 7.5% in 2025 against interest of 1.2% in 2024. CIA estimates of the Soviet burden exist, but the agency raised its 1970s figure from under 8% of GNP to 11-13% in 1976 (James Noren, "CIA's Analysis of the Soviet Economy", archived here) and the estimates found were ranges and charts, not a year-by-year open series, so none are included.
 
+## Stories from this data
+
+- [The US spent more on debt interest than on national defense in 2026](https://datahub.io/blog/us-interest-vs-defense-2026): In fiscal 2026 the US government spent $1,052bn on net interest on its debt, above $1 trillion for the first time, and $965bn on national defense. Interest passed defense in 2024, the first time in budget records going back to 1940.
+
 ## Data
 
 Three CSV files in `data/`, UTF-8.
